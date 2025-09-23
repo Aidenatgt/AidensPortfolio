@@ -1,7 +1,8 @@
 {
   "title": "Neural Network",
-  "short": "I don't mean I used Tensorflow...",
-  "long": "I'm not sure how I feel about many applications of AI, but I think the technology itself is fantastic and the math is satisfying to me. I love me some good backpropogation. So naturally I decided that since I like this stuff I would make a neural network. From scratch. I used Rust with minimal libraries. The libraries were just things that help implement concurrency, random number generation, and things like that. Nothing that would do the actual neural network part for me. I didn't implement any super fancy SIMD stuff or any optimizations like that, I was also taking classes so we can't be getting too far ahead of ourselves.",
+  "short": "From scratch, down to custom CUDA kernels.",
+  "long": "Currently, I'm on my second iteration of this project. I'm not sure how I feel about many applications of AI, but I think the technology itself is fantastic and the math is satisfying to me. I love me some good backpropogation. So naturally I decided that since I like this stuff I would make a neural network. From scratch. I used Rust with minimal libraries. The libraries were just things that help implement concurrency (rayon), random number generation (rand), and create lazy static values (lazy_static). The rest of this project involves a linear algebra module I created to reduce complexity in implementation by including matrix dimensions as a generic type (which means anywhere in the program which may operate on matrices of incompatible dimensions will prevent throw compiler errors, eliminating a class of runtime errors with a simple design pattern).",
   "image": "NeuralDemo.png",
-  "image_desc": "several panes of code from the project"
+  "image_desc": "several panes of code from the project",
+  "repo": "https://github.com/Aidenatgt/NeuralNet.git"
 }
