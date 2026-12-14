@@ -1,0 +1,5 @@
+{
+  "title": "Evolved Pacman Controller",
+  "short": "Controller to direct agents in a game of Pacman",
+  "long": "Based on an assignment from my Evolutionary Computing class, I evolved tree-based controllers to control pacmen and ghosts. They were evolved using multiobjective fitnesses (controller performance and tree complexity), competitive co-evolution, and Genetic Programming. This project involved subtree replacement and crossover, diversity control, complexity minimization, and aggressive performance optimizations. Because it is based on an assignment, the repository is kept private.",
+}
